@@ -84,5 +84,5 @@ Marietta College graduate and Google Data Analytics Certificate holder seeking a
 
 indy.d.flores@gmail.com
 
-* GitHub: *(your GitHub link)*
-* LinkedIn: *(your LinkedIn link)*
+* LinkedIn: www.linkedin.com/in/india-flores-1a67192b0
+
